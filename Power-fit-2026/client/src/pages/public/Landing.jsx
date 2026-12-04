@@ -103,7 +103,7 @@ const Landing = () => {
     image: fitSalsaImg,
   },
   {
-    name: 'Katherine & Gloria & Katherine & Daniela & Claudia',
+    name: 'Katherine & Gloria',
     role: 'Coach de Bienestar',
     description:
       'Nosotras nos encargamos de guiar y motivar las clases de baile entretenido, contagiando alegría, ritmo y activación en cada sesión. Por otro lado, nuestro equipo de ejercicio localizado se enfoca en fortalecer, tonificar y mejorar la condición física de cada persona. Juntas, somos un equipo comprometido en inspirar y acompañar a nuestra comunidad a cuidar su salud. ¡Demostramos día a día que con actitud, disciplina y unión, todo es posible!',
